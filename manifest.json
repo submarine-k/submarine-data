@@ -1,20 +1,31 @@
 {
-  "bytes": 5064166,
-  "counts": {
-    "answerPairs": 47672,
-    "questions": 1495,
-    "tiers": {
-      "deepcut": 19627,
-      "krillion": 1307,
-      "plankton": 6807,
-      "rare": 9612,
-      "schooler": 9804,
-      "tooclever": 515
-    }
+  "manifest_version": 3,
+  "name": "Submarine for Krillion",
+  "version": "2.7.0",
+  "description": "Unofficial solo private practice companion with local answer review and result recording.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "sidePanel",
+    "clipboardWrite",
+    "offscreen",
+    "storage"
+  ],
+  "action": {
+    "default_title": "Open Submarine",
+    "default_icon": "submarine128.png"
   },
-  "file": "releases/data-000002.json",
-  "schema": 1,
-  "scope": "reviewed offline/private practice",
-  "sha256": "cd8d1b76a24667ee4106f5cec848ee38aaec2513c089b6e7c71d247c993b4ef3",
-  "version": 2
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "icons": {
+    "128": "submarine128.png"
+  },
+  "optional_host_permissions": [
+    "https://raw.githubusercontent.com/*"
+  ]
 }
