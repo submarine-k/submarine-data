@@ -1,0 +1,20 @@
+{
+  "bytes": 4777719,
+  "counts": {
+    "answerPairs": 44475,
+    "questions": 1446,
+    "tiers": {
+      "deepcut": 17928,
+      "krillion": 1244,
+      "plankton": 6433,
+      "rare": 9092,
+      "schooler": 9265,
+      "tooclever": 513
+    }
+  },
+  "file": "releases/data-000001.json",
+  "schema": 1,
+  "scope": "reviewed offline/private practice",
+  "sha256": "fb39ab3761ee27301a40b501f507de556e896b508fe3c97a6ca7fb57a4cb0275",
+  "version": 1
+}
